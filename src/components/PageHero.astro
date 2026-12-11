@@ -1,0 +1,45 @@
+---
+/**
+ * Banner used at the top of inner pages.
+ * variant "solar"   -> the solar-field background used on About / Products / Events / Blogs
+ * variant "electric" -> the panel close-up with the electric overlay used on OPEX / Contact / Data sheets
+ */
+interface Props {
+  title: string;
+  body?: string;
+  variant?: "solar" | "electric";
+}
+
+const { title, body, variant = "solar" } = Astro.props;
+
+const bg =
+  variant === "solar"
+    ? {
+        image: "/wp-content/uploads/2021/08/threesinha-solar-background.jpg",
+        overlay: "/wp-content/uploads/2021/08/threesinha-solar-background-overlay.png",
+      }
+    : {
+        image: "/wp-content/uploads/2020/09/andreas-gucklhorn-7razCd-RUGs-unsplash-1.jpg",
+        overlay: "/wp-content/uploads/2020/09/electric-overlay.png",
+      };
+---
+
+<section
+  class="relative overflow-hidden bg-cover bg-center"
+  style={`background-image: url('${bg.image}');`}
+>
+  <div
+    class="absolute inset-0 bg-cover bg-center"
+    style={`background-image: url('${bg.overlay}');`}
+    aria-hidden="true"
+  >
+  </div>
+  <div class="absolute inset-0 bg-gradient-to-r from-white via-white/90 to-white/10" aria-hidden="true"></div>
+  <div class="container-site relative py-20 md:py-28">
+    <div class="max-w-2xl">
+      <h1 class="text-4xl leading-tight md:text-6xl">{title}</h1>
+      {body && <p class="mt-6 text-base leading-relaxed text-muted md:text-lg">{body}</p>}
+      <slot />
+    </div>
+  </div>
+</section>

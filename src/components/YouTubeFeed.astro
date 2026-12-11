@@ -1,0 +1,54 @@
+---
+/**
+ * Static replacement for the "Feeds for YouTube" plugin.
+ * Videos live in src/data/youtube.json; thumbnails come straight from YouTube.
+ * Clicking a card swaps the thumbnail for the embedded player.
+ */
+import videos from "../data/youtube.json";
+import site from "../data/site.json";
+---
+
+<section class="container-site py-16">
+  <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+    {
+      videos.map((v) => (
+        <article class="overflow-hidden rounded-2xl border border-black/5 bg-white shadow-sm">
+          <button
+            type="button"
+            class="group relative block aspect-video w-full bg-black"
+            data-yt={v.id}
+            aria-label={`Play video: ${v.title}`}
+          >
+            <img
+              src={`https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`}
+              alt=""
+              loading="lazy"
+              class="h-full w-full object-cover opacity-90 transition group-hover:opacity-100"
+            />
+            <span class="absolute inset-0 m-auto flex h-14 w-14 items-center justify-center rounded-full bg-brand text-xl text-white shadow-lg">
+              ▶
+            </span>
+          </button>
+          <p class="line-clamp-2 p-4 text-sm">{v.title}</p>
+        </article>
+      ))
+    }
+  </div>
+  <div class="mt-8 text-center">
+    <a href={site.social.youtube} target="_blank" rel="noopener" class="btn">Subscribe</a>
+  </div>
+</section>
+
+<script>
+  document.querySelectorAll<HTMLButtonElement>("[data-yt]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const iframe = document.createElement("iframe");
+      iframe.src = `https://www.youtube-nocookie.com/embed/${btn.dataset.yt}?autoplay=1`;
+      iframe.title = btn.getAttribute("aria-label") ?? "YouTube video";
+      iframe.allow = "accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture";
+      iframe.allowFullscreen = true;
+      iframe.className = "aspect-video w-full";
+      btn.replaceWith(iframe);
+    });
+  });
+</script>

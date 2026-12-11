@@ -1,0 +1,278 @@
+{
+  "shared": {
+    "heroTitle": "Three Sinha Solar PV Systems",
+    "introDefault": "Every hour, enough photons impact our planet to theoretically satisfy global energy needs for an entire year. Solar technology is improving and costs are dropping rapidly, though, so our ability to harness the sun’s abundance of energy is on the rise. In fact, a report from the International Energy Agency indicates that solar energy could become the largest global source of electricity by 2050. In the coming years, we will all be enjoying the benefits of solar-generated electricity in one way or another.",
+    "introImage": "/wp-content/uploads/2021/08/solar-systems-intro-1.jpg",
+    "howItWorks": [
+      "When sunlight hits solar cells, electrons are shaken free and move around. Electrons are the negatively charged particles that sit around the nucleus of an atom (the nucleus consists of protons and neutrons). An electric current is simply the movement or flow of electrons in the same direction. A bolt of lightning, for example, is a sudden surge of electrons across a build-up of charge within clouds, or between clouds and the ground.",
+      "If you place a group of these PV cells together in a panel, and install a number of panels side by side, you can create a flow of electrons and DC electricity. The electricity used in households, however, is AC 240 volts. Therefore a box called a solar inverter – usually no bigger than your average shopping basket – is used to convert the DC electricity to AC so it can be used immediately by occupants and the electricity grid."
+    ],
+    "diagram": "/wp-content/uploads/2021/08/solar-systems-2.jpg",
+    "steps": [
+      "Photovoltaic (PV) cells convert sunlight to direct current (DC) electricity.",
+      "The inverter converts DC into alternating current (AC) electricity.",
+      "The electrical panel sends power to your lights and appliances.",
+      "The utility meter measures the energy you draw and feed back to the grid."
+    ],
+    "moduleImage": "/wp-content/uploads/2020/09/solar_panel_PNG10-1024x683.png",
+    "moduleText": "The solar array consists of PV modules which convert sunlight into electric energy. Stand-Alone PV systems are designed to operate independent from the electric utility grid, and are generally designed and sized to supply certain DC and/or AC electrical loads. Stand-alone systems may be powered by a PV array only or may use utility power as a backup power source.",
+    "whyChoose": {
+      "title": "Why Choose Three sinha Solar",
+      "items": [
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.",
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.",
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.",
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo."
+      ]
+    }
+  },
+  "brands": {
+    "ja": {
+      "name": "JA Solar",
+      "text": ["JA Solar was founded in 2005. The company’s business ranges from silicon wafers, cells and modules to complete photovoltaic power systems, and its products are sold to 135 countries and regions. On the strength of its continuous technological innovation, sound financial condition, well-established global sales and customer service network, JA Solar has been highly recognized by authoritative associations in the industry as a leading global manufacturer of high-performance PV products."],
+      "website": "https://www.jasolar.com/html/en/"
+    },
+    "canadian": {
+      "name": "Canadian Solar",
+      "text": ["Canadian Solar Inc. is a company that manufactures solar photovoltaic modules, founded in 2001 in, you would have never guessed, Ontario, Canada. It is widely regarded as one of the top 3 largest solar manufacturers in the world, having subsidiaries in over 24 countries on all 6 continents. They have been listed by Bloomberg New Energy Finance as the number 1 module manufacturer in 2018 and named among the best developers of global utility-scale solar projects the year prior. In fact, the company is also involved in large scale solar projects, both in North and South America, Europe, and the Pacific area."],
+      "website": "https://www.canadiansolar.com/"
+    },
+    "longi": {
+      "name": "LONGi Solar",
+      "text": [
+        "LONGi Solar was founded in February 2000 as Xi’an LONGi Silicon Materials Corporation. The company’s initial focus was on the development and production of single crystal (mono) silicon wafers that are used in many of major solar panels. LONGi was the only Solar Panel manufacturer to be named AAA-rated by the PV ModuleTech Bankability Ratings in the Q3 2020 rankings. LONGi’s production capacity for wafers and modules keeps the first position in the world, it had reached 105GW and 60GW respectively by the end of 2021. In September 2022, LONGi announced that they had broken the new world record of conversion efficiency of 26.12% for its p-type silicon heterojunction (HJT) cell.",
+        "LONGi recently announced the next generation Hi-MO N panel which uses the N-type (TOPCon) cells built on a proprietary high-performance cell technology to achieve up to 22.3% efficiency and generate up to 570W. Many premium manufacturers, such as LG, REC and SunPower, have used cells based on N-type wafers for many years but now LONGi, along with several other Chinese producers such as Jinko Solar, are developing and refining new N-type structures and are set to significantly ramp up production of these more efficient cells to drive down costs."
+      ],
+      "website": "https://www.longi.com/en/"
+    },
+    "sma": {
+      "name": "SMA",
+      "text": ["As a leading global specialist in photovoltaic system technology, SMA is setting the standards today for the decentralized, digital and renewable energy supply of tomorrow. More than 3,000 SMA employees in 18 countries have devoted themselves to this task. Our innovative solutions for every type of photovoltaic application offer people and companies worldwide greater independence in meeting their energy needs. In collaboration with our partners and customers, we are helping people transition to a self-sufficient, decentralized and renewable energy supply."],
+      "website": "http://www.phonosolar.com/international/index.html"
+    },
+    "sungrow": {
+      "name": "Sungrow",
+      "text": ["Sungrow is a more than $1.5 billion company. As a key high-tech enterprise in China, Sungrow specializes in R&D, production, sales, and service of new energy power supply devices for solar energy, wind energy, energy storage, new energy automotive drive systems, floating and land-based PV power plants. Our objective is always to provide clean power for all, today, tomorrow and beyond."],
+      "website": "https://www.sungrowpower.com/en"
+    },
+    "solis": {
+      "name": "Solis (Ginlong)",
+      "text": [
+        "Established in 2005, Ginlong Technologies (Stock Code: 300763.SZ) is one of most experienced and largest manufacturers of solar inverters.",
+        "Ginlong’s cost-effective solutions for residential, commercial, and utility-scale users deliver value at every level of the solar supply chain, engaging both homeowners and businesses, as well as power producers and renewable energy investors across the globe.",
+        "Presented under the Solis brand, the company’s solar inverter product line uses innovative string technology to deliver first-class reliability, validated under the most stringent international certifications."
+      ],
+      "website": "https://www.ginlong.com/?l=en-us"
+    },
+    "suntree": {
+      "name": "Suntree",
+      "text": ["Since its inception, Suntree has started the prelude of building its own brand. After 10 years of experience, Suntree has won as many as 40 patents, including 10 invention patents. During this period, Suntree not only acquired Shenzhen Litto New Energy Co.,Ltd, entered into Grid inverter market, but also was rated as state-level high-tech enterprises and technology research and development centers, and has become the State Grid designated suppliers."],
+      "website": "https://www.chinasuntree.com/"
+    },
+    "hager": {
+      "name": "Hager",
+      "text": ["Hager Group is a leading supplier of solutions and services for electrical installations in residential, commercial and industrial buildings. Our range of solutions and services extends from energy distribution to cable management and from security systems to building automation."],
+      "website": "https://www.hager.com/_en/1.htm?lang=en"
+    },
+    "lapp": {
+      "name": "LAPP",
+      "text": ["LAPP: This name stands for innovative connection solutions like no other. Our brand stands for quality, customer service and a deep understanding of the industries and applications in which our products are used. We are the world market leader, supplying everything from cable, connectors and accessories to fully integrated connection solutions. LAPP products are used in production machinery, industrial robots, public transport, food processing, alternative energy, charging systems for electric vehicles, oil drilling platforms and much more."],
+      "website": "https://lappindia.lappgroup.com/industries/photovoltaic.html"
+    },
+    "must-inverter": {
+      "name": "MUST Energy",
+      "text": [
+        "MUST ENERGY Established in Shenzhen, China in 1998. Which is a leading manufacturer of power protection products and service solutions, including Uninterruptible Power Supplies (UPS), Power Inverters, Solar Inverters, Charge Controllers, Batteries, and Automatic Voltage Regulators (AVR).",
+        "MUST has established an enviable reputation based on passion, quality, innovation, reliability, and integrity for power protection technology, service excellence, complete customer satisfaction and confidence unmatched within the industry.",
+        "In the past years, with a strong R&D team, internal automation equipment design, manufacturing capability, and continuous quality improvement, MUST has a diverse customer base that includes financial services, telecommunication, IT, Agency, transport, government, power, oil, gas, water, education, medical, leisure, and manufacturing industries."
+      ],
+      "website": "https://www.mustups.com/category/products/"
+    },
+    "mipaq": {
+      "name": "MIPAQ",
+      "text": [
+        "The MIPAQ (Modules Integrating Power, Application, and Quality) products enable highly efficient power inverter designs to be used in Uninterruptible Power Supply (UPS); industrial drives, such as compressors, pumps, and fans; solar power plants; and air conditioning systems. The modules are characterized by enhanced testing and are delivered as known-good systems.",
+        "The MIPAQ family is based on an innovative packaging concept and utilizes the advantages of the Infineon IGBT4 chips. These chips feature excellent electrical ruggedness, provide approximately 20 percent lower switching losses than IGBT3 and offer higher power cycling capability. All MIPAQ products feature an IGBT six-pack configuration. The MIPAQ family today includes three products. The modules “MIPAQ™ base” and “MIPAQ™ sense” offer significant board space savings. The family members differ in certain functionalities.",
+        "For example, the “MIPAQ base” module integrates shunts, while the “MIPAQ sense” module offers an additional current measurement feature that is fully digital with galvanically isolated output signals, and the “MIPAQ serve” module includes adapted driver electronics."
+      ],
+      "website": "https://www.infineon.com/cms/en/about-infineon/press/market-news/2008/INFAIM200805-065.html"
+    },
+    "growatt": {
+      "name": "Growatt",
+      "text": [
+        "With a vision to build a green and sustainable future, a group of pioneers in the global PV industry headed by David Ding came together in 2011 and founded Growatt. The passion to enable everyone to benefit from sustainable energy inspires deep devotion in Team Growatt, who work relentlessly to deliver high-quality products and services to global customers.",
+        "Within a decade’s time, Growatt quickly grows to become a leading global distributed energy solution provider. Today, Growatt is already the global No.1 residential inverter supplier and also the largest user-side energy storage inverter supplier in the world. Yet, the passion we share with our global partners to create a better world continues to take us forward."
+      ],
+      "website": "https://www.ginverter.com/"
+    },
+    "huawei": {
+      "name": "Huawei",
+      "text": ["Huawei leverages its advantages in digital and power electronics technologies, and innovates in integrating its established digital technologies with PV, energy storage, cloud, and AI technologies. It offers intelligent FusionSolar PV+storage solutions for five scenarios in power generation, transmission, distribution, and consumption: Smart PV & ESS Generator, Smart String Energy Storage System, C&I Smart PV Solution, Residential Smart PV Solution, and Smart Micro-grid Solution. The solutions reduce the levelized cost of electricity (LCOE) of PV plants over the lifetime and improve the grid forming performance, making PV a primary energy source. Through continuous innovation, FusionSolar Smart PV will make green power a primary energy source for every home and organization."],
+      "website": "https://solar.huawei.com/eu"
+    },
+    "jyc": {
+      "name": "JYC Battery",
+      "text": [
+        "JYC Battery Manufacturer Co., Ltd is a professional and leading manufacturer of lead-acid batteries with 22 years of experience.",
+        "JYC has production bases in both China and Malaysia. Totaling 200,000 square meters of workshops and 1500 highly-skilled employees. JYC produces all series of lead-acid batteries, including the general series, deep cycle series, gel series, high rate series, OPzV and OPzS series, start-stop AGM/EFB car series, and more."
+      ],
+      "website": "https://www.jycbattery.com/"
+    },
+    "exide": {
+      "name": "Exide",
+      "text": ["Exide has been one of India’s most reliable brands for more than seven decades, enjoying an unrivaled reputation and recall. Our constant emphasis on innovation, extensive geographic footprint, strong relationship with marquee clients, and steady technology upgrades with global business partners have made us a distinct frontrunner in the lead-acid storage batteries space for automotive and industrial applications."],
+      "website": "https://www.exideindustries.com/"
+    },
+    "must-battery": {
+      "name": "MUST Lithium Battery",
+      "text": ["MUST wall mounted Lithium battery (LiFePO₄ battery) solutions are highly integrated, deep cycle backup power solutions for your solar home energy storage system. With rich experience and advanced techniques, the product has the features of the fashionable design, high energy, high power density, long service life, and easiness of installation and expansion."],
+      "website": "https://www.exideindustries.com/"
+    }
+  },
+  "systems": {
+    "on-grid": {
+      "path": "/solar-systems/",
+      "title": "On Grid",
+      "brochure": "/wp-content/uploads/2023/10/Page_29_-_Solar_On_Grid.pdf",
+      "dataSheets": "/solar-systems/data-sheets/",
+      "showGridSection": true,
+      "stepCount": 4,
+      "showSchemes": true,
+      "groups": [
+        {
+          "title": "Solar Module",
+          "showModuleIntro": true,
+          "items": [
+            { "brand": "ja", "logo": "/wp-content/uploads/elementor/thumbs/ja-pz8lkx12ufa1y3vx23or6kquc7sfrvp46od051rnck.png", "anchor": "sma" },
+            { "brand": "canadian", "logo": "/wp-content/uploads/elementor/thumbs/canedian-pz6xn7kggjjgqk2rjx6dzkdrr8urcqqz70mdzn0sms.png", "anchor": "sma" },
+            { "brand": "longi", "logo": "/wp-content/uploads/elementor/thumbs/Screenshot-from-2022-12-15-15-04-51-1-pz8jb6y7f4mpd7s06xrrt85qcou55e0qbvbvwiznck.png", "anchor": "sma" }
+          ]
+        },
+        {
+          "title": "Solar Grid Inverter",
+          "intro": "Besides providing miscellaneous solar power solutions for private clients and residential buildings, we also help commercial businesses, as well as government institutions in switching to solar power.",
+          "introImage": "/wp-content/uploads/2020/09/produktseite_kv_stp-30-display.png",
+          "items": [
+            { "brand": "sma", "logo": "/wp-content/uploads/elementor/thumbs/sma-solar-technology-logo-509C714D1B-seeklogo.com_-ow7lepe8hmjxdpvwjoifyeaaage9mhf1ae8udtyc50.png", "anchor": "sma" },
+            { "brand": "sungrow", "logo": "/wp-content/uploads/elementor/thumbs/sungrow-logo-ow7lj2dc0qomzjn9x4kttlzahqgwz16km43ttcqppi.png", "anchor": "sun-grow" },
+            { "brand": "solis", "logo": "/wp-content/uploads/2020/09/5bdc2304dbfda.png", "anchor": "solis" }
+          ]
+        },
+        {
+          "title": "DC SPD, AC SPD / DC Disconnection Switch",
+          "items": [
+            { "brand": "suntree", "logo": "/wp-content/uploads/elementor/thumbs/logo-1-1-ow7lw764ajvz15vufntu5gvamd1wkmhgo4vtzfzotw.png", "anchor": "sun-tree" }
+          ]
+        },
+        {
+          "title": "AC Disconnection Switch",
+          "items": [
+            { "brand": "hager", "logo": "/wp-content/uploads/elementor/thumbs/logo_hager-ow7lyln9rb6cpae8ep7iiv1p9t7o8s0ro0wi4wfgxg.png", "anchor": "hager" }
+          ]
+        },
+        {
+          "title": "Solar DC Cable",
+          "items": [
+            { "brand": "lapp", "logo": "/wp-content/uploads/2020/09/logo_lapp.png", "anchor": "lapp" }
+          ]
+        }
+      ]
+    },
+    "off-grid": {
+      "path": "/off-grid/",
+      "title": "Off Grid",
+      "brochure": "/wp-content/uploads/2023/10/Page_28_-_Solar_Off_Grid.pdf",
+      "dataSheets": "/solar-systems/data-sheets-offgrid/",
+      "showGridSection": false,
+      "stepCount": 3,
+      "showSchemes": false,
+      "groups": [
+        {
+          "title": "Solar Module",
+          "showModuleIntro": true,
+          "items": [
+            { "brand": "canadian", "logo": "/wp-content/uploads/2022/12/canedian-300x75.png", "anchor": "canadian-solar" },
+            { "brand": "longi", "logo": "/wp-content/uploads/2022/12/Screenshot-from-2022-12-15-15-04-51-1.png", "anchor": "longi-solar" },
+            { "brand": "ja", "logo": "/wp-content/uploads/2022/12/ja.png", "anchor": "ja-solar" }
+          ]
+        },
+        {
+          "title": "Solar Off Grid Inverters",
+          "items": [
+            { "brand": "must-inverter", "logo": "/wp-content/uploads/2022/12/must.png", "anchor": "must" },
+            { "brand": "mipaq", "logo": "/wp-content/uploads/2022/12/mipaq.png", "anchor": "mipamm" },
+            { "brand": "growatt", "logo": "/wp-content/uploads/2022/12/growatt.png", "anchor": "growatt" }
+          ]
+        },
+        {
+          "title": "Off Grid Battery",
+          "items": [
+            { "brand": "jyc", "logo": "/wp-content/uploads/elementor/thumbs/gel-pz8ndhjxpsa7x2ooz3ds6anl2cnfuff1r453w41xf8.png", "anchor": "gell-battery-01-year-warranty" },
+            { "brand": "exide", "logo": "/wp-content/uploads/elementor/thumbs/exide-pz8nm1uzzg09p68uysnew4urwqftz5f09i4davcsqc.png", "anchor": "vehicle-battery-01-year-warranty" },
+            { "brand": "must-battery", "logo": "/wp-content/uploads/elementor/thumbs/must-q023uenypzlx8ukvkrzqlzeai9h0uu55lbnvcwr59w.png", "anchor": "lifepo4-battery" }
+          ]
+        }
+      ]
+    },
+    "hybrid": {
+      "path": "/hybrid/",
+      "title": "Hybrid",
+      "intro": "Hybrid power are combinations between different technologies to produce power. In power engineering, the term ‘hybrid’ describes a combined power and energy storage system. Hybrid systems, as the name implies, combine two or more modes of electricity generation together, usually using renewable technologies such as solar photovoltaic (PV). Hybrid systems provide a high level of energy security through the mix of generation methods, and often will incorporate a storage system Battery. Solar PV gives variable output which can be buffered with battery storage. However, large variations exist in production over the day, as well in many places seasonally. The battery helps match the power with the load. A hybrid solar inverter additionally allows the storage of low-cost electricity drawn down on cheap tariffs.",
+      "brochure": "/wp-content/uploads/2023/10/Solar_Hybrid_Leaflet_1.pdf",
+      "dataSheets": "/solar-systems/data-sheets-hybrid/",
+      "showGridSection": false,
+      "stepCount": 3,
+      "showSchemes": false,
+      "groups": [
+        {
+          "title": "Solar Module",
+          "showModuleIntro": true,
+          "items": [
+            { "brand": "canadian", "logo": "/wp-content/uploads/2022/12/canedian-300x75.png", "anchor": "canadian-solar" },
+            { "brand": "longi", "logo": "/wp-content/uploads/2022/12/Screenshot-from-2022-12-15-15-04-51-1.png", "anchor": "longi-solar" },
+            { "brand": "ja", "logo": "/wp-content/uploads/2022/12/ja.png", "anchor": "ja-solar" }
+          ]
+        },
+        {
+          "title": "Solar Hybrid Inverters",
+          "items": [
+            { "brand": "huawei", "logo": "/wp-content/uploads/2023/03/download-1.png", "anchor": "huawei" },
+            { "brand": "solis", "logo": "/wp-content/uploads/2020/09/5bdc2304dbfda.png", "anchor": "solis" }
+          ]
+        },
+        {
+          "title": "Off Grid Battery",
+          "items": [
+            { "brand": "jyc", "logo": "/wp-content/uploads/elementor/thumbs/gel-pz8ndhjxpsa7x2ooz3ds6anl2cnfuff1r453w41xf8.png", "anchor": "gell-battery-01-year-warranty", "dataSheets": "/solar-systems/data-sheets-offgrid/" },
+            { "brand": "exide", "logo": "/wp-content/uploads/elementor/thumbs/exide-pz8nm1uzzg09p68uysnew4urwqftz5f09i4davcsqc.png", "anchor": "vehicle-battery-01-year-warranty", "dataSheets": "/solar-systems/data-sheets-offgrid/" },
+            { "brand": "must-battery", "logo": "/wp-content/uploads/elementor/thumbs/must-q023uenypzlx8ukvkrzqlzeai9h0uu55lbnvcwr59w.png", "anchor": "lifepo4-battery", "dataSheets": "/solar-systems/data-sheets-offgrid/" }
+          ]
+        }
+      ]
+    }
+  },
+  "schemes": {
+    "intro": "In Sri Lanka, the Solar Grid Connected system is categorized into the following three concepts.",
+    "items": [
+      {
+        "title": "Net Metering",
+        "points": [
+          "Pay your domestic electricity bill using the solar energy units that you generate.",
+          "Additional energy units will be deducted from your electricity bills for the next ten years",
+          "No monetary payments will be made."
+        ]
+      },
+      {
+        "title": "Net Accounting",
+        "points": [
+          "Pay your domestic electricity bill using the solar energy units that you generate",
+          "Get paid for each additional solar unit generated."
+        ]
+      },
+      {
+        "title": "Net Plus",
+        "points": ["Pay your electricity bill separately and earn money for the energy units that you generate."]
+      }
+    ]
+  }
+}

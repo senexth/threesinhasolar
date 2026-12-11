@@ -1,0 +1,39 @@
+---
+import PageHero from "./PageHero.astro";
+import datasheets from "../data/datasheets.json";
+
+interface Props {
+  system: keyof typeof datasheets;
+}
+const page = datasheets[Astro.props.system];
+---
+
+<PageHero title="Product Data Sheets" variant="electric">
+  <a href="/contact/" class="btn mt-8">Contact Us</a>
+</PageHero>
+
+<section class="container-site py-16">
+  {
+    page.groups.map((g) => (
+      <div id={g.anchor} class="mb-14">
+        <h4 class="mb-6 border-l-4 border-brand pl-4 text-2xl">{g.name}</h4>
+        <div class="grid grid-cols-2 gap-6 sm:grid-cols-3 lg:grid-cols-4">
+          {g.sheets.map((s) =>
+            s.file ? (
+              <a href={s.file} target="_blank" rel="noopener" class="group block">
+                <img
+                  src={s.thumb}
+                  alt={`${g.name} data sheet`}
+                  loading="lazy"
+                  class="w-full rounded-xl border border-black/5 shadow-sm transition group-hover:shadow-lg"
+                />
+              </a>
+            ) : (
+              <img src={s.thumb} alt={`${g.name} data sheet`} loading="lazy" class="w-full rounded-xl border border-black/5 shadow-sm" />
+            ),
+          )}
+        </div>
+      </div>
+    ))
+  }
+</section>

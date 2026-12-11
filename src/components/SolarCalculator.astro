@@ -1,0 +1,82 @@
+---
+/** Solar calculator (was the twc-solar-calculator WordPress plugin on the home page). */
+---
+
+<div class="calc" id="solar-calculator" data-solar-calc>
+  <h2>Solar calculator</h2>
+  <div class="tabs flex justify-center gap-3" role="group" aria-label="Tariff">
+    <button type="button" data-tariff="commercial" aria-pressed="false">Commercial</button>
+    <button type="button" data-tariff="domestic" aria-pressed="true">Domestic</button>
+  </div>
+
+  <h6>Your monthly usage</h6>
+  <p class="text-sm text-muted">(Enter one value, the other will be auto-calculated)</p>
+  <div class="mt-4 grid gap-4 sm:grid-cols-2">
+    <div class="field">
+      <input id="sc-units" type="text" inputmode="decimal" autocomplete="off" />
+      <label for="sc-units">Units</label>
+    </div>
+    <div class="field">
+      <input id="sc-bill" type="text" inputmode="decimal" autocomplete="off" />
+      <label for="sc-bill">LKR</label>
+    </div>
+  </div>
+
+  <h6>The recommended capacity for your usage</h6>
+  <p class="value"><span data-out="kw">0</span> kW</p>
+</div>
+
+<script>
+  import {
+    billToUnits,
+    formatNumber,
+    recommendedKw,
+    stripCommas,
+    unitsToBill,
+    type Tariff,
+  } from "../lib/calc";
+
+  document.querySelectorAll<HTMLElement>("[data-solar-calc]").forEach((root) => {
+    const units = root.querySelector<HTMLInputElement>("#sc-units")!;
+    const bill = root.querySelector<HTMLInputElement>("#sc-bill")!;
+    const kw = root.querySelector<HTMLElement>('[data-out="kw"]')!;
+    const tabs = root.querySelectorAll<HTMLButtonElement>("[data-tariff]");
+    let tariff: Tariff = "domestic";
+
+    const updateKw = () => {
+      const u = parseFloat(stripCommas(units.value || "0"));
+      kw.textContent = formatNumber(recommendedKw(isNaN(u) ? 0 : u));
+    };
+
+    const fromUnits = () => {
+      if (units.value === "") {
+        bill.value = "";
+      } else {
+        bill.value = formatNumber(unitsToBill(Number(stripCommas(units.value)), tariff));
+      }
+      updateKw();
+    };
+
+    const fromBill = () => {
+      if (bill.value === "") {
+        units.value = "";
+      } else {
+        units.value = formatNumber(billToUnits(Number(stripCommas(bill.value)), tariff));
+      }
+      updateKw();
+    };
+
+    units.addEventListener("input", fromUnits);
+    bill.addEventListener("input", fromBill);
+
+    tabs.forEach((btn) =>
+      btn.addEventListener("click", () => {
+        tariff = btn.dataset.tariff as Tariff;
+        tabs.forEach((b) => b.setAttribute("aria-pressed", String(b === btn)));
+        // Same as the plugin: recalc from units if given, otherwise from the bill.
+        if (units.value) fromUnits();
+        else fromBill();
+      }),
+    );
+  });
+</script>

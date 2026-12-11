@@ -1,0 +1,23 @@
+{
+  "_note": "Values ported 1:1 from the old WordPress plugins (twc-solar-calculator, twc-opex-calculator, twc-opex-calculator-offgrid). Edit here, not in the components.",
+  "opexOnGrid": {
+    "sqftPerKva": 70,
+    "monthlyGenerationPerKva": 114,
+    "first7Years": { "days": 22, "rate": 0.16 },
+    "after7Years": { "days": 15.5, "rate": 0.2 }
+  },
+  "opexOffGrid": {
+    "efficiency": 0.95,
+    "batteries": [
+      { "label": "Exide", "image": "/wp-content/uploads/2023/01/exide-300x71.png" },
+      { "label": "JYC", "image": "/wp-content/uploads/2023/01/mustandjyc.png" },
+      { "label": "Must", "image": "/wp-content/uploads/2023/01/mustandjyc.png" }
+    ],
+    "inverterPlans": [
+      { "label": "1 kW", "value": 6 },
+      { "label": "2 kW", "value": 12 },
+      { "label": "3 kW", "value": 12 },
+      { "label": "5 kW", "value": 24 }
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+---
+import Layout from "../layouts/Layout.astro";
+import PageHero from "../components/PageHero.astro";
+import OpexOnGridCalculator from "../components/OpexOnGridCalculator.astro";
+import OpexOffGridCalculator from "../components/OpexOffGridCalculator.astro";
+import opex from "../data/opex.json";
+---
+
+<!-- The old Hybrid page simply showed both calculators. -->
+<Layout title="Opex Hybrid" description={opex.hero.body}>
+  <PageHero title="OPEX – Hybrid" body={opex.hero.body} variant="electric" />
+
+  <section id="opex-calculator" class="bg-soft py-20">
+    <div class="container-site grid items-start gap-10 lg:grid-cols-2">
+      <OpexOnGridCalculator />
+      <OpexOffGridCalculator />
+    </div>
+  </section>
+</Layout>

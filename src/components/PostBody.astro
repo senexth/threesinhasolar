@@ -1,0 +1,41 @@
+---
+import { formatDate, type Post } from "../lib/posts";
+
+interface Props {
+  post: Post;
+  backHref: string;
+  backLabel: string;
+}
+const { post, backHref, backLabel } = Astro.props;
+---
+
+<article class="container-site max-w-3xl py-16">
+  <a href={backHref} class="text-sm font-semibold text-brand">← {backLabel}</a>
+  <time datetime={post.date} class="mt-6 block text-sm text-muted">{formatDate(post.date)}</time>
+  <h1 class="mt-2 text-3xl leading-tight md:text-5xl">{post.title}</h1>
+
+  <div class="prose-site mt-10 space-y-6">
+    {
+      post.content.map((block) => {
+        switch (block.type) {
+          case "p":
+            return <p>{block.text}</p>;
+          case "h3":
+            return <h3 class="text-xl">{block.text}</h3>;
+          case "img":
+            return <img src={block.src} alt="" loading="lazy" class="w-full rounded-2xl" />;
+          case "gallery":
+            return (
+              <div class="grid grid-cols-2 gap-4 sm:grid-cols-3">
+                {block.images.map((src) => (
+                  <a href={src} target="_blank" rel="noopener">
+                    <img src={src} alt="" loading="lazy" class="aspect-square w-full rounded-xl object-cover" />
+                  </a>
+                ))}
+              </div>
+            );
+        }
+      })
+    }
+  </div>
+</article>

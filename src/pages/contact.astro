@@ -1,0 +1,101 @@
+---
+import Layout from "../layouts/Layout.astro";
+import PageHero from "../components/PageHero.astro";
+import Showrooms from "../components/Showrooms.astro";
+import site from "../data/site.json";
+
+// Set PUBLIC_CONTACT_ENDPOINT in .env to POST the form somewhere (JSON body).
+// Without it, the form opens the visitor's email app addressed to the sales inbox.
+const endpoint = import.meta.env.PUBLIC_CONTACT_ENDPOINT ?? "";
+---
+
+<Layout title="Contact">
+  <PageHero title="Contact Us" variant="electric" />
+
+  <section class="container-site grid gap-12 py-16 md:grid-cols-2">
+    <form id="contact-form" class="space-y-5" data-endpoint={endpoint} data-email={site.email} novalidate>
+      <div>
+        <label for="cf-name" class="mb-1 block text-sm font-semibold">Your Name *</label>
+        <input id="cf-name" name="name" type="text" required autocomplete="name" class="w-full rounded-xl border border-black/15 px-4 py-3 outline-none focus:border-brand focus:ring-2 focus:ring-brand/20" />
+      </div>
+      <div>
+        <label for="cf-email" class="mb-1 block text-sm font-semibold">Email *</label>
+        <input id="cf-email" name="email" type="email" required autocomplete="email" placeholder="Email Address" class="w-full rounded-xl border border-black/15 px-4 py-3 outline-none focus:border-brand focus:ring-2 focus:ring-brand/20" />
+      </div>
+      <div>
+        <label for="cf-message" class="mb-1 block text-sm font-semibold">Your Message *</label>
+        <textarea id="cf-message" name="message" rows="6" required placeholder="Message" class="w-full rounded-xl border border-black/15 px-4 py-3 outline-none focus:border-brand focus:ring-2 focus:ring-brand/20"></textarea>
+      </div>
+      <!-- honeypot -->
+      <input type="text" name="company" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true" />
+      <button type="submit" class="btn">SEND MESSAGE</button>
+      <p id="cf-status" class="text-sm" role="status" aria-live="polite"></p>
+    </form>
+
+    <div class="rounded-3xl bg-soft p-8">
+      <h2 class="mb-4 text-2xl">{site.headOffice.label}</h2>
+      <p class="mb-6 text-muted">{site.headOffice.address}</p>
+      <p class="font-semibold">Hotline</p>
+      {
+        site.hotlines.map((tel) => (
+          <p>
+            <a href={`tel:${tel.replace(/[^\d+]/g, "")}`} class="text-muted hover:text-brand">
+              {tel}
+            </a>
+          </p>
+        ))
+      }
+      <p class="mt-4 font-semibold">Email</p>
+      <a href={`mailto:${site.email}`} class="text-muted hover:text-brand">{site.email}</a>
+    </div>
+  </section>
+
+  <Showrooms />
+</Layout>
+
+<script>
+  const form = document.getElementById("contact-form") as HTMLFormElement | null;
+  const status = document.getElementById("cf-status");
+
+  form?.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    if (!status) return;
+    const data = new FormData(form);
+    if (data.get("company")) return; // bot
+
+    const name = String(data.get("name") ?? "").trim();
+    const email = String(data.get("email") ?? "").trim();
+    const message = String(data.get("message") ?? "").trim();
+
+    if (!name || !message || !/^\S+@\S+\.\S+$/.test(email)) {
+      status.className = "text-sm text-brand";
+      status.textContent = "Please fill in your name, a valid email and your message.";
+      return;
+    }
+
+    const endpoint = form.dataset.endpoint;
+    if (!endpoint) {
+      const subject = encodeURIComponent(`Website enquiry from ${name}`);
+      const body = encodeURIComponent(`${message}\n\n${name}\n${email}`);
+      window.location.href = `mailto:${form.dataset.email}?subject=${subject}&body=${body}`;
+      return;
+    }
+
+    status.className = "text-sm text-muted";
+    status.textContent = "Sending…";
+    try {
+      const res = await fetch(endpoint, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify({ name, email, message }),
+      });
+      if (!res.ok) throw new Error(String(res.status));
+      form.reset();
+      status.className = "text-sm text-green-700";
+      status.textContent = "Thank you! Your message has been sent.";
+    } catch {
+      status.className = "text-sm text-brand";
+      status.textContent = `Sorry, something went wrong. Please email us at ${form.dataset.email}.`;
+    }
+  });
+</script>

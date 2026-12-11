@@ -1,0 +1,40 @@
+---
+import showrooms from "../data/showrooms.json";
+---
+
+<section class="container-site py-16">
+  <h2 class="section-title mb-10">Showrooms</h2>
+  <div class="grid gap-8 md:grid-cols-2">
+    {
+      showrooms.map((s) => (
+        <article class="overflow-hidden rounded-2xl border border-black/5 bg-white shadow-sm">
+          <iframe
+            src={s.map}
+            title={`Map – ${s.name}`}
+            loading="lazy"
+            class="h-56 w-full border-0"
+            referrerpolicy="no-referrer-when-downgrade"
+          />
+          <div class="p-6">
+            <h3 class="mb-3 text-lg">{s.name}</h3>
+            <ul class="space-y-1.5 text-sm text-muted">
+              <li>📍 {s.address}</li>
+              <li>
+                📞{" "}
+                <a href={`tel:${s.phone.replace(/[^\d+]/g, "")}`} class="hover:text-brand">
+                  {s.phone}
+                </a>
+              </li>
+              <li>
+                ✉️{" "}
+                <a href={`mailto:${s.email}`} class="hover:text-brand">
+                  {s.email}
+                </a>
+              </li>
+            </ul>
+          </div>
+        </article>
+      ))
+    }
+  </div>
+</section>

@@ -1,0 +1,169 @@
+---
+import Layout from "../layouts/Layout.astro";
+import PageHero from "../components/PageHero.astro";
+import YouTubeFeed from "../components/YouTubeFeed.astro";
+import Showrooms from "../components/Showrooms.astro";
+import about from "../data/about.json";
+import site from "../data/site.json";
+---
+
+<Layout title="About" description={about.intro.body}>
+  <PageHero title={about.intro.title} body={about.intro.body}>
+    <a href="/contact/" class="btn mt-8">Contact Us</a>
+  </PageHero>
+
+  <!-- Story -->
+  <section class="container-site py-16">
+    <h2 class="section-title mb-10">{about.story.title}</h2>
+    <div class="prose-site grid items-start gap-10 md:grid-cols-2">
+      <div>{about.story.paragraphs.map((p) => <p>{p}</p>)}</div>
+      <div>
+        <img src={about.story.image} alt="Three Sinha Managing Director" class="mb-6 w-full rounded-3xl" loading="lazy" />
+        <p>{about.story.closing}</p>
+      </div>
+    </div>
+  </section>
+
+  <YouTubeFeed />
+
+  <!-- Group companies -->
+  <section class="bg-soft py-16">
+    <div class="container-site grid items-center gap-10 md:grid-cols-2">
+      <div class="grid grid-cols-3 items-center gap-6">
+        {
+          about.groupCompanies.map((c) => (
+            <a href={c.href} target="_blank" rel="noopener">
+              <img src={c.image} alt={c.alt} class="mx-auto max-h-24 w-auto" loading="lazy" />
+            </a>
+          ))
+        }
+      </div>
+      <div>
+        <h2 class="text-3xl leading-tight md:text-4xl">
+          Backed by the trusted <span class="block text-brand">Three Sinha Group</span>
+        </h2>
+        <a href={site.groupWebsite} target="_blank" rel="noopener" class="btn-outline mt-6">Visit Group Website</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="container-site py-16">
+    <h2 class="section-title mb-10">Stats about us</h2>
+    <div class="grid grid-cols-2 gap-6 md:grid-cols-4">
+      {
+        about.stats.map((s) => (
+          <div class="rounded-2xl bg-soft p-6 text-center">
+            <p class="font-display text-4xl text-brand">{s.value}</p>
+            <p class="mt-2 text-sm text-muted">{s.label}</p>
+          </div>
+        ))
+      }
+    </div>
+  </section>
+
+  <!-- Affiliates -->
+  <section class="container-site py-10">
+    <h2 class="section-title mb-10">Our Technical Affiliates</h2>
+    <div class="grid grid-cols-2 items-center gap-8 sm:grid-cols-4 lg:grid-cols-7">
+      {
+        about.technicalAffiliates.map((a) => (
+          <a href={a.href} target="_blank" rel="noopener" title={a.name}>
+            <img src={a.image} alt={a.name} class="mx-auto max-h-16 w-auto grayscale transition hover:grayscale-0" loading="lazy" />
+          </a>
+        ))
+      }
+    </div>
+
+    <h2 class="section-title mt-16 mb-10">Our Service Affiliates</h2>
+    <div class="flex flex-wrap items-center justify-center gap-12">
+      {
+        about.serviceAffiliates.map((a) => (
+          <a href={a.href} target="_blank" rel="noopener" title={a.name}>
+            <img src={a.image} alt={a.name} class="max-h-20 w-auto" loading="lazy" />
+          </a>
+        ))
+      }
+    </div>
+  </section>
+
+  <!-- Vision & mission -->
+  <section class="bg-soft py-16">
+    <div class="container-site grid gap-10 md:grid-cols-2">
+      <div>
+        <h2 class="mb-4 text-3xl">Our Vision</h2>
+        <p class="leading-relaxed text-muted">{about.vision}</p>
+      </div>
+      <div>
+        <h2 class="mb-4 text-3xl">Our Mission</h2>
+        <p class="leading-relaxed text-muted">{about.mission}</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Team -->
+  <section class="container-site py-16">
+    <h2 class="section-title mb-10">Our Management Team</h2>
+    <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+      {
+        about.team.map((m) => (
+          <div class="text-center">
+            <img src={m.image} alt={m.name} class="mx-auto mb-4 aspect-square w-full max-w-60 rounded-3xl object-cover" loading="lazy" />
+            <h6 class="text-lg">{m.name}</h6>
+            {m.role.map((r) => (
+              <p class="text-sm text-muted">{r}</p>
+            ))}
+          </div>
+        ))
+      }
+    </div>
+  </section>
+
+  <!-- Achievements -->
+  <section class="container-site py-16">
+    <h2 class="section-title mb-10">Our Achievements</h2>
+    {
+      about.achievements.map((g) => (
+        <div class="mb-12">
+          <h5 class="mb-6 text-center text-xl text-brand">{g.group}</h5>
+          <div class="grid grid-cols-2 gap-6 sm:grid-cols-3 lg:grid-cols-4">
+            {g.items.map((a) => (
+              <figure class="text-center">
+                <img src={a.image} alt={a.title} class="mx-auto max-h-48 w-auto" loading="lazy" />
+                <figcaption class="mt-2 text-sm text-muted">{a.title}</figcaption>
+              </figure>
+            ))}
+          </div>
+        </div>
+      ))
+    }
+  </section>
+
+  <!-- Testimonials -->
+  <section class="bg-soft py-16">
+    <div class="container-site">
+      <h2 class="section-title mb-10">Customer Testimonials</h2>
+      <div class="grid gap-8 md:grid-cols-2">
+        {
+          about.testimonials.map((t) => (
+            <blockquote class="rounded-2xl bg-white p-8 shadow-sm">
+              <p class="leading-relaxed text-muted">“{t.quote}”</p>
+              <footer class="mt-6 text-sm">
+                {t.name && <p class="font-bold">{t.name}</p>}
+                <p class="text-muted">{t.role}</p>
+                <p class="font-semibold text-brand">{t.company}</p>
+              </footer>
+            </blockquote>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <Showrooms />
+
+  <section class="container-site flex flex-wrap justify-center gap-4 pb-6">
+    <a href="/#solar-calculator" class="btn">Solar Calculator</a>
+    <a href="/opex/#opex-calculator" class="btn">OPEX Calculator</a>
+  </section>
+</Layout>

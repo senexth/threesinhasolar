@@ -1,0 +1,60 @@
+---
+/** OPEX Off Grid calculator (was the twc-opex-calculator-offgrid WordPress plugin). */
+import config from "../data/calculators.json";
+const { batteries, inverterPlans } = config.opexOffGrid;
+---
+
+<div class="calc" data-opex-offgrid>
+  <h2>Opex Calculator - Off Grid</h2>
+  <div class="grid gap-4 text-left">
+    <div class="field">
+      <input data-in="wattage" id="ofg-wattage" type="text" inputmode="decimal" placeholder="Wattage Of The System (W)" autocomplete="off" />
+      <label for="ofg-wattage">Wattage (W)</label>
+    </div>
+    <div class="grid gap-4 sm:grid-cols-2">
+      <div class="field">
+        <select data-in="battery" id="ofg-battery">
+          <option value="">Select The Battery</option>
+          {batteries.map((b, i) => <option value={i}>{b.label}</option>)}
+        </select>
+        <label for="ofg-battery">Battery Type</label>
+      </div>
+      <div class="field">
+        <select data-in="plan" id="ofg-plan">
+          <option value="">Select The Wattage</option>
+          {inverterPlans.map((p) => <option value={p.value}>{p.label}</option>)}
+        </select>
+        <label for="ofg-plan">Invertor Capacity (kW)</label>
+      </div>
+    </div>
+  </div>
+
+  <p class="value red mt-8" data-out="result">0.0</p>
+  <p class="mt-2 text-sm text-muted">Please use the value in red to find the approximate number of hours</p>
+  <img data-out="battery-chart" alt="Battery backup hours chart" class="mx-auto mt-6 hidden max-w-full" />
+</div>
+
+<script>
+  import config from "../data/calculators.json";
+  import { opexOffGrid } from "../lib/calc";
+
+  document.querySelectorAll<HTMLElement>("[data-opex-offgrid]").forEach((root) => {
+    const wattage = root.querySelector<HTMLInputElement>('[data-in="wattage"]')!;
+    const battery = root.querySelector<HTMLSelectElement>('[data-in="battery"]')!;
+    const plan = root.querySelector<HTMLSelectElement>('[data-in="plan"]')!;
+    const result = root.querySelector<HTMLElement>('[data-out="result"]')!;
+    const chart = root.querySelector<HTMLImageElement>('[data-out="battery-chart"]')!;
+
+    const update = () => {
+      result.textContent = opexOffGrid(Number(wattage.value), Number(plan.value));
+      const selected = battery.value === "" ? null : config.opexOffGrid.batteries[Number(battery.value)];
+      const show = !!(selected && wattage.value && plan.value);
+      chart.classList.toggle("hidden", !show);
+      if (show && selected) chart.src = selected.image;
+    };
+
+    wattage.addEventListener("input", update);
+    battery.addEventListener("change", update);
+    plan.addEventListener("change", update);
+  });
+</script>

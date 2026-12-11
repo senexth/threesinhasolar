@@ -1,0 +1,67 @@
+---
+/** OPEX On Grid calculator (was the twc-opex-calculator WordPress plugin). */
+---
+
+<div class="calc" data-opex-ongrid>
+  <h2>Opex Calculator - On Grid</h2>
+  <div class="grid gap-4 sm:grid-cols-2">
+    <div class="field">
+      <input data-in="roof" id="og-roof" type="text" inputmode="decimal" autocomplete="off" />
+      <label for="og-roof">Roof Area (sqft)</label>
+    </div>
+    <div class="field">
+      <input data-in="kva" id="og-kva" type="text" inputmode="decimal" autocomplete="off" />
+      <label for="og-kva">Transformer Capacity (KVA)</label>
+    </div>
+  </div>
+
+  <h6>Recommended Capacity</h6>
+  <p class="value red"><span data-out="capacity">0</span> KVA</p>
+
+  <h6>Monthly power generation</h6>
+  <p class="value"><span data-out="monthlyGeneration">0</span> KVA</p>
+
+  <h6>Monthly Earnings</h6>
+  <div class="grid grid-cols-2 gap-4">
+    <div>
+      <p class="text-xl font-bold" data-out="monthlyFirst7">0</p>
+      <p class="text-xs text-muted">1st 7 years (LKR)</p>
+    </div>
+    <div>
+      <p class="text-xl font-bold" data-out="monthlyAfter7">0</p>
+      <p class="text-xs text-muted">After 7 years (LKR)</p>
+    </div>
+  </div>
+
+  <h6>Annual Earnings</h6>
+  <div class="grid grid-cols-2 gap-4">
+    <div>
+      <p class="text-xl font-bold" data-out="annualFirst7">0</p>
+      <p class="text-xs text-muted">1st 7 years (LKR)</p>
+    </div>
+    <div>
+      <p class="text-xl font-bold" data-out="annualAfter7">0</p>
+      <p class="text-xs text-muted">After 7 years (LKR)</p>
+    </div>
+  </div>
+</div>
+
+<script>
+  import { formatNumber, opexOnGrid } from "../lib/calc";
+
+  document.querySelectorAll<HTMLElement>("[data-opex-ongrid]").forEach((root) => {
+    const roof = root.querySelector<HTMLInputElement>('[data-in="roof"]')!;
+    const kva = root.querySelector<HTMLInputElement>('[data-in="kva"]')!;
+
+    const update = () => {
+      const result = opexOnGrid(Number(roof.value) || 0, parseFloat(kva.value));
+      for (const [key, value] of Object.entries(result)) {
+        const el = root.querySelector(`[data-out="${key}"]`);
+        if (el) el.textContent = formatNumber(value);
+      }
+    };
+
+    roof.addEventListener("input", update);
+    kva.addEventListener("input", update);
+  });
+</script>

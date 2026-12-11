@@ -1,0 +1,98 @@
+{
+  "intro": {
+    "title": "About Three Sinha Solar",
+    "body": "Founded in 1968, Three Sinha, a household name in Sri Lanka, has an impressive 40-year legacy of partnership with our customers, providing them with the best solar power solutions in Sri Lanka and impeccable after sales service."
+  },
+  "story": {
+    "title": "The go to name for your Home Improvement Needs",
+    "image": "/wp-content/uploads/2023/01/ThreeSinhaMD-1536x1024-2.jpg",
+    "paragraphs": [
+      "Founded in 1968, Three Sinha, a household name in Sri Lanka, has an impressive 52-years legacy of partnership with our customers, solving their toughest problems in the construction industry. We are proud of our reputation as a solution provider and as an innovator in the market. Our corporate culture is based on dedication, respect, and continuous improvement. We have ventured into diverse areas in the construction industry such as Steel Building and Roofing, Roller Doors and Roller Shutters, Steel and Aluminum Fabrications, Stainless Steel Railings, etc. At Three Sinha, we have a clear vision for the future and understand how to react to the ever changing environment. Our goal is to provide customers with the most convenient and effective source of basic, high-quality pre-engineered and pre-fabricated steel buildings and related construction products. We develop or acquire relevant information, engineering know-how, state-of-the-art manufacturing techniques, and delivery systems continuously. Our Success is measured by how well we satisfy our customers’ requirements and their success.",
+      "We are committed to remaining accessible and responsive to them. In order to be better prepared to serve our customers, Three Sinha is investing in its employees, internal processes, tools, and business systems. We are strengthening our existing core competencies as well as investing in the development of new capabilities to meet the increasing demand of our customers."
+    ],
+    "closing": "Three Sinha strives to be recognized as an employer of choice and has established programs designed to attract and retain a highly skilled and motivated workforce. Our people are our greatest asset. We are working as hard as we can to give you the highest quality products, the best value for your money, the most convenient way to shop, and the strongest security possible. Buy your construction requirement from Three Sinha. It is the right choice."
+  },
+  "groupCompanies": [
+    { "image": "/wp-content/uploads/2020/09/threesinha-roller-door.png", "href": "https://threesinha.lk/", "alt": "Three Sinha Roller Doors" },
+    { "image": "/wp-content/uploads/2020/09/threesinha-aluminum.png", "href": "https://threesinha.lk/products/aluminium-fabrications-and-sensor-doors/", "alt": "Three Sinha Aluminium" },
+    { "image": "/wp-content/uploads/2020/09/iklo.png", "href": "https://iklo.lk/", "alt": "Iklo Industries" }
+  ],
+  "stats": [
+    { "label": "Solar Panels", "value": 0 },
+    { "label": "KW Served", "value": 0 },
+    { "label": "Customers Served", "value": 0 },
+    { "label": "Years of Experience", "value": 0 }
+  ],
+  "technicalAffiliates": [
+    { "name": "Suntree", "image": "/wp-content/uploads/2020/10/Suntree.png", "href": "https://www.chinasuntree.com/" },
+    { "name": "Hager", "image": "/wp-content/uploads/2020/10/Hager.png", "href": "https://hager.com" },
+    { "name": "LAPP", "image": "/wp-content/uploads/2020/10/LAPP.png", "href": "https://www.lappgroup.com/" },
+    { "name": "Leapton", "image": "/wp-content/uploads/2020/10/Leapton.png", "href": "http://www.leaptonpv.com/English/" },
+    { "name": "SMA", "image": "/wp-content/uploads/2020/10/SMA.png", "href": "https://www.sma.de/en/" },
+    { "name": "Phono Solar", "image": "/wp-content/uploads/2020/10/Phono.png", "href": "http://www.phonosolar.com/international/index.html" },
+    { "name": "Solis", "image": "/wp-content/uploads/2020/10/Solis.png", "href": "http://www.sunmadesolar.lk/solis-inverter/" }
+  ],
+  "serviceAffiliates": [
+    { "name": "Ministry of Power & Energy", "image": "/wp-content/uploads/2020/10/Solar.png", "href": "http://www.energy.gov.lk/" },
+    { "name": "LECO", "image": "/wp-content/uploads/2020/10/LECO-1.png", "href": "http://www.leco.lk/index_e.php" },
+    { "name": "CEB", "image": "/wp-content/uploads/2020/10/CEB.png", "href": "https://ceb.lk/" }
+  ],
+  "vision": "Three Sinha Group is committed to providing with continuously improved means, strategies and products that will help to improve the net worth in business accomplishments, enhance family security and help to create prosperity to the lives of our patrons, whilst enjoying ourselves in the process.",
+  "mission": "Three Sinha Group constantly strives hard to be the most creative and sustainable solution provider in our lines of business. We are engaged in solar, steel buildings and roofing, roller doors and roller shutters, steel and aluminum fabrications and stainless steel railings in the construction industry.",
+  "team": [
+    { "name": "Manjula Ariyakumara", "role": ["Managing Director"], "image": "/wp-content/uploads/2023/01/Manjula.jpg" },
+    { "name": "Chamila Yurangani", "role": ["Head of Human Resources"], "image": "/wp-content/uploads/2023/01/Chamila.jpg" },
+    { "name": "Tecla Thirananagamage", "role": ["Factory Manager"], "image": "/wp-content/uploads/2023/01/Tecla.jpg" },
+    { "name": "Hemamali Balasooriya", "role": ["Senior Accountant", "B.Sc(Accountancy) USJP,CBA", "Chartered Finalist"], "image": "/wp-content/uploads/2023/02/Hemamali-Balasooriya.jpg" },
+    { "name": "Sarath Padmasiri", "role": ["Accountant, BS.C(Bus.Ad) SAT", "Chartered Finalist"], "image": "/wp-content/uploads/2023/01/Sarath.jpg" },
+    { "name": "Hemantha Rajapaksha", "role": ["HR Manager", "B.Sc(Adm)"], "image": "/wp-content/uploads/2023/01/Hemantha.jpg" },
+    { "name": "Eng. B.P.S. Enoch Shimron", "role": ["Electrical Engineer", "BEng(Hons) in Electrical & Electronic Engineering (UOS) UK"], "image": "/wp-content/uploads/2023/02/Eng.-B.P.S.Enoch-Shimron.jpg" }
+  ],
+  "achievements": [
+    {
+      "group": "CNCI Achiever awards",
+      "items": [
+        { "title": "CNCI Achiever awards 2019", "image": "/wp-content/uploads/2023/01/1.png" },
+        { "title": "CNCI Achiever awards 2018", "image": "/wp-content/uploads/2023/01/2.png" },
+        { "title": "CNCI Achiever awards 2017", "image": "/wp-content/uploads/2023/01/3.png" },
+        { "title": "CNCI Achiever awards 2016", "image": "/wp-content/uploads/2023/01/4.png" },
+        { "title": "CNCI Achiever awards 2015", "image": "/wp-content/uploads/2023/01/5.png" },
+        { "title": "CNCI Achiever awards 2014", "image": "/wp-content/uploads/2023/01/6.png" },
+        { "title": "CNCI Achiever awards 2013", "image": "/wp-content/uploads/2023/01/7.png" }
+      ]
+    },
+    {
+      "group": "Entrepreneur of the Year",
+      "items": [
+        { "title": "Entrepreneur of the Year 2018", "image": "/wp-content/uploads/2023/01/1-1.png" },
+        { "title": "Entrepreneur of the Year 2016", "image": "/wp-content/uploads/2023/01/2-1.png" },
+        { "title": "Entrepreneur of the Year 2016", "image": "/wp-content/uploads/2023/01/3-1.png" },
+        { "title": "Entrepreneur of the Year 2015", "image": "/wp-content/uploads/2023/01/4-1.png" },
+        { "title": "Entrepreneur of the Year 2014", "image": "/wp-content/uploads/2023/01/5-1.png" },
+        { "title": "Entrepreneur of the Year 2013", "image": "/wp-content/uploads/2023/01/6-1.png" }
+      ]
+    },
+    {
+      "group": "Product Award – SLIA",
+      "items": [
+        { "title": "Product Award – SLIA 2018", "image": "/wp-content/uploads/2023/01/1-2.png" },
+        { "title": "Product Award – SLIA 2016", "image": "/wp-content/uploads/2023/01/2-2.png" },
+        { "title": "Product Award – SLIA 2013", "image": "/wp-content/uploads/2023/01/3-2.png" }
+      ]
+    }
+  ],
+  "testimonials": [
+    {
+      "quote": "We have been dealing with the ThreeSinha Group for the last 10 years and have recognized them as a trusted business partner. We have purchased various products and services offered by ThreeSinha and we are highly satisfied of the quality, durability and reliability.",
+      "name": "Dr. D.K. Rajapaksa",
+      "role": "Chairman",
+      "company": "D. Samson Industries"
+    },
+    {
+      "quote": "For over a decade Hanco Constructions has been working closely with ThreeSinha in various projects and events. ThreeSinha provides high-quality Roller Doors alongside other products, as well as professionaly done services. Their business credibility and work ethic are commendable.",
+      "name": "",
+      "role": "Managing Director",
+      "company": "Hanco Constructions (PVT) LTD"
+    }
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "on-grid": {
+    "path": "/solar-systems/data-sheets/",
+    "title": "Data Sheets",
+    "groups": [
+      {
+        "name": "Leapton",
+        "anchor": "leapton",
+        "sheets": [
+          { "thumb": "/wp-content/uploads/2020/12/LP166166-M-66-HMH_400-420-223x300.jpg", "file": "/wp-content/uploads/2020/12/LP166166-M-66-HMH_400-420.pdf" },
+          { "thumb": "/wp-content/uploads/2020/12/LP166166-M-72-MH_430-450-223x300.jpg", "file": "/wp-content/uploads/2020/12/LP166166-M-72-MH_430-450.pdf" }
+        ]
+      },
+      {
+        "name": "Phono Solar",
+        "anchor": "phono-solar",
+        "sheets": [
+          { "thumb": "/wp-content/uploads/2020/12/GL-EN-TwinPlus-156-T-5BB_2_375-395-221x300.jpg", "file": "/wp-content/uploads/2020/12/GL-EN-TwinPlus-156-T-5BB_2_375-395.pdf" },
+          { "thumb": "/wp-content/uploads/2020/12/GL-EN-TwinPlus-158.75-T-5BB_2_395-415-221x300.jpg", "file": "/wp-content/uploads/2020/12/GL-EN-TwinPlus-158.75-T-5BB_2_395-415.pdf" },
+          { "thumb": "/wp-content/uploads/2020/12/GL-EN-TwinPlus-166-T-9BB_2_430-450-221x300.jpg", "file": "/wp-content/uploads/2020/12/GL-EN-TwinPlus-166-T-9BB_2_430-450.pdf" }
+        ]
+      },
+      {
+        "name": "SMA",
+        "anchor": "sma",
+        "sheets": [
+          { "thumb": "/wp-content/uploads/2020/12/SB_1.5-2.5-1-VL-40-212x300.jpg", "file": "/wp-content/uploads/2020/12/SB_1.5-2.5-1-VL-40-scaled.jpg" },
+          { "thumb": "/wp-content/uploads/2020/12/SB_3-6-1-AV-40-212x300.jpg", "file": "/wp-content/uploads/2020/12/SB_3-6-1-AV-40-scaled.jpg" },
+          { "thumb": "/wp-content/uploads/2020/12/SHP-100-150-212x300.jpg", "file": "/wp-content/uploads/2020/12/SHP-100-150-scaled.jpg" },
+          { "thumb": "/wp-content/uploads/2020/12/STP_8-10-3-AV-40-212x300.jpg", "file": "/wp-content/uploads/2020/12/STP_8-10-3-AV-40-scaled.jpg" },
+          { "thumb": "/wp-content/uploads/2020/12/STP_15-25TL-30-212x300.jpg", "file": "/wp-content/uploads/2020/12/STP_15-25TL-30-scaled.jpg" },
+          { "thumb": "/wp-content/uploads/2020/12/STP110-60-212x300.jpg", "file": "/wp-content/uploads/2020/12/STP110-60-scaled.jpg" }
+        ]
+      },
+      {
+        "name": "Sun Grow",
+        "anchor": "sun-grow",
+        "sheets": [
+          { "thumb": "/wp-content/uploads/2020/12/SG_3K-3K6-4K-4K6-5K-6K-D-221x300.jpg", "file": "/wp-content/uploads/2020/12/SG_3K-3K6-4K-4K6-5K-6K-D.pdf" },
+          { "thumb": "/wp-content/uploads/2020/12/SG_110CX-Datasheet-221x300.jpg", "file": "/wp-content/uploads/2020/12/SG_110CX-Datasheet.pdf" },
+          { "thumb": "/wp-content/uploads/2020/12/SG_250HX-221x300.jpg", "file": "/wp-content/uploads/2020/12/SG_250HX.pdf" },
+          { "thumb": "/wp-content/uploads/2020/12/SG_33CX-40CX-50CX-221x300.jpg", "file": "/wp-content/uploads/2020/12/SG_33CX-40CX-50CX.pdf" },
+          { "thumb": "/wp-content/uploads/2020/12/SG_3K-D-5K-D-768x521.jpg", "file": "/wp-content/uploads/2020/12/SG_3K-D-5K-D.pdf" },
+          { "thumb": "/wp-content/uploads/2020/12/SG_3K-4K-5K-6K-D-768x521.jpg", "file": "/wp-content/uploads/2020/12/SG_3K-4K-5K-6K-D.pdf" }
+        ]
+      },
+      {
+        "name": "Solis",
+        "anchor": "solis",
+        "sheets": [
+          { "thumb": "/wp-content/uploads/2020/12/Solis-25-40K-5GSolis-40-50K-HV-5G-220x300.jpg", "file": "/wp-content/uploads/2020/12/Solis-25-40K-5GSolis-40-50K-HV-5G.pdf" },
+          { "thumb": "/wp-content/uploads/2020/12/Solis-50-60KSolis-60K-HV-220x300.jpg", "file": "/wp-content/uploads/2020/12/Solis-50-60KSolis-60K-HV.pdf" },
+          { "thumb": "/wp-content/uploads/2020/12/Solis-100-110K-5G-220x300.jpg", "file": "/wp-content/uploads/2020/12/Solis-100-110K-5G.pdf" },
+          { "thumb": "/wp-content/uploads/2020/12/Solis-1P4-5K-4G-220x300.jpg", "file": "/wp-content/uploads/2020/12/Solis-1P4-5K-4G.pdf" },
+          { "thumb": "/wp-content/uploads/2020/12/Solis-3P5-20K-4G-220x300.jpg", "file": "/wp-content/uploads/2020/12/Solis-3P5-20K-4G.pdf" },
+          { "thumb": "/wp-content/uploads/2020/12/Solis-80K-5G-220x300.jpg", "file": "/wp-content/uploads/2020/12/Solis-80K-5G.pdf" },
+          { "thumb": "/wp-content/uploads/2020/12/Solis-125K-EHV-5G-220x300.jpg", "file": "/wp-content/uploads/2020/12/Solis-125K-EHV-5G.pdf" },
+          { "thumb": "/wp-content/uploads/2020/12/Solis-mini-1000-3000-4G-220x300.jpg", "file": "/wp-content/uploads/2020/12/Solis-mini-1000-3000-4G.pdf" }
+        ]
+      },
+      {
+        "name": "Sun Tree",
+        "anchor": "sun-tree",
+        "sheets": [
+          { "thumb": "/wp-content/uploads/2020/12/DC-Switch-DC-SPD-AC-SPD-Combiners-221x300.jpg", "file": "/wp-content/uploads/2020/12/DC-Switch-DC-SPD-AC-SPD-Combiners.pdf" }
+        ]
+      },
+      {
+        "name": "Hager",
+        "anchor": "hager",
+        "sheets": [
+          { "thumb": "/wp-content/uploads/2020/12/HAGER_ISOLATOR-212x300.jpg", "file": "/wp-content/uploads/2020/12/HAGER_ISOLATOR.pdf" }
+        ]
+      },
+      {
+        "name": "Lapp",
+        "anchor": "lapp",
+        "sheets": [
+          { "thumb": "/wp-content/uploads/2020/12/LAPP-Solar-Cable-212x300.jpg", "file": "/wp-content/uploads/2020/12/LAPP-Solar-Cable.pdf" }
+        ]
+      }
+    ]
+  },
+  "off-grid": {
+    "path": "/solar-systems/data-sheets-offgrid/",
+    "title": "Data Sheets OffGrid",
+    "groups": [
+      {
+        "name": "Canadian Solar",
+        "anchor": "canadian-solar",
+        "sheets": [
+          { "thumb": "/wp-content/uploads/2022/12/candian-dataset-1-214x300.png", "file": "/wp-content/uploads/2020/12/LP166166-M-66-HMH_400-420.pdf" },
+          { "thumb": "/wp-content/uploads/2022/12/canedian-dataset-2-214x300.png", "file": "/wp-content/uploads/2020/12/LP166166-M-72-MH_430-450.pdf" }
+        ]
+      },
+      {
+        "name": "Longi Solar",
+        "anchor": "longi-solar",
+        "sheets": [
+          { "thumb": "/wp-content/uploads/2022/12/longi-ds-1-220x300.png", "file": "/wp-content/uploads/2020/12/LP166166-M-66-HMH_400-420.pdf" },
+          { "thumb": "/wp-content/uploads/2022/12/longi-ds-2-219x300.png", "file": "/wp-content/uploads/2020/12/LP166166-M-72-MH_430-450.pdf" }
+        ]
+      },
+      {
+        "name": "JA Solar",
+        "anchor": "ja-solar",
+        "sheets": [
+          { "thumb": "/wp-content/uploads/2022/12/ja-ds-1-222x300.png", "file": "/wp-content/uploads/2020/12/LP166166-M-66-HMH_400-420.pdf" },
+          { "thumb": "/wp-content/uploads/2022/12/ja-ds-2-220x300.png", "file": "/wp-content/uploads/2020/12/LP166166-M-72-MH_430-450.pdf" }
+        ]
+      },
+      {
+        "name": "Must",
+        "anchor": "must",
+        "sheets": [
+          { "thumb": "/wp-content/uploads/2022/12/must-ds-1-230x300.png", "file": "/wp-content/uploads/2020/12/Solis-25-40K-5GSolis-40-50K-HV-5G.pdf" },
+          { "thumb": "/wp-content/uploads/2022/12/must-ds-2-271x300.png", "file": "/wp-content/uploads/2020/12/Solis-1P4-5K-4G.pdf" }
+        ]
+      },
+      {
+        "name": "Mipamm",
+        "anchor": "mipamm",
+        "sheets": [
+          { "thumb": "/wp-content/uploads/2022/12/mipaq-ds-1-247x300.png", "file": "/wp-content/uploads/2020/12/Solis-25-40K-5GSolis-40-50K-HV-5G.pdf" },
+          { "thumb": "/wp-content/uploads/2022/12/mipaq-ds-2-230x300.png", "file": "/wp-content/uploads/2020/12/Solis-1P4-5K-4G.pdf" }
+        ]
+      },
+      {
+        "name": "Growatt",
+        "anchor": "growatt",
+        "sheets": [
+          { "thumb": "/wp-content/uploads/2022/12/grow-ds-1-248x300.png", "file": "/wp-content/uploads/2020/12/Solis-25-40K-5GSolis-40-50K-HV-5G.pdf" },
+          { "thumb": "/wp-content/uploads/2022/12/grow-ds-2-300x294.png", "file": "/wp-content/uploads/2020/12/Solis-1P4-5K-4G.pdf" }
+        ]
+      },
+      {
+        "name": "GELL BATTERY 01 YEAR WARRANTY",
+        "anchor": "gell-battery-01-year-warranty",
+        "sheets": [
+          { "thumb": "/wp-content/uploads/2022/12/gel-ds-1-216x300.png", "file": "/wp-content/uploads/2020/12/HAGER_ISOLATOR.pdf" },
+          { "thumb": "/wp-content/uploads/2022/12/get-ds-2.png", "file": null }
+        ]
+      },
+      {
+        "name": "VEHICLE BATTERY 01 YEAR WARRANTY",
+        "anchor": "vehicle-battery-01-year-warranty",
+        "sheets": [
+          { "thumb": "/wp-content/uploads/2022/12/ex-ds-1-232x300.png", "file": "/wp-content/uploads/2020/12/HAGER_ISOLATOR.pdf" },
+          { "thumb": "/wp-content/uploads/2022/12/ex-ds-2.png", "file": null }
+        ]
+      },
+      {
+        "name": "LiFePo4 Battery",
+        "anchor": "lifepo4-battery",
+        "sheets": [
+          { "thumb": "/wp-content/uploads/2023/01/must-dt-1-220x300.png", "file": "/wp-content/uploads/2020/12/HAGER_ISOLATOR.pdf" },
+          { "thumb": "/wp-content/uploads/2023/01/must-dt-2.png", "file": null }
+        ]
+      }
+    ]
+  },
+  "hybrid": {
+    "path": "/solar-systems/data-sheets-hybrid/",
+    "title": "Data Sheets Hybrid",
+    "groups": [
+      {
+        "name": "Canadian Solar",
+        "anchor": "canadian-solar",
+        "sheets": [
+          { "thumb": "/wp-content/uploads/2022/12/candian-dataset-1-214x300.png", "file": "/wp-content/uploads/2020/12/LP166166-M-66-HMH_400-420.pdf" },
+          { "thumb": "/wp-content/uploads/2022/12/canedian-dataset-2-214x300.png", "file": "/wp-content/uploads/2020/12/LP166166-M-72-MH_430-450.pdf" }
+        ]
+      },
+      {
+        "name": "Longi Solar",
+        "anchor": "longi-solar",
+        "sheets": [
+          { "thumb": "/wp-content/uploads/2022/12/longi-ds-1-220x300.png", "file": "/wp-content/uploads/2020/12/LP166166-M-66-HMH_400-420.pdf" },
+          { "thumb": "/wp-content/uploads/2022/12/longi-ds-2-219x300.png", "file": "/wp-content/uploads/2020/12/LP166166-M-72-MH_430-450.pdf" }
+        ]
+      },
+      {
+        "name": "JA Solar",
+        "anchor": "ja-solar",
+        "sheets": [
+          { "thumb": "/wp-content/uploads/2022/12/ja-ds-1-222x300.png", "file": "/wp-content/uploads/2020/12/LP166166-M-66-HMH_400-420.pdf" },
+          { "thumb": "/wp-content/uploads/2022/12/ja-ds-2-220x300.png", "file": "/wp-content/uploads/2020/12/LP166166-M-72-MH_430-450.pdf" }
+        ]
+      },
+      {
+        "name": "Huawei",
+        "anchor": "huawei",
+        "sheets": [
+          { "thumb": "/wp-content/uploads/2023/03/huawei-hybrid-datasheet-1-213x300.png", "file": "/wp-content/uploads/2023/03/Huawei-Hybrid-1-Phase.pdf" },
+          { "thumb": "/wp-content/uploads/2023/03/huawei-hybrid-datasheet-2-212x300.png", "file": "/wp-content/uploads/2023/03/Huawei-Hybrid-3-Phase.pdf" }
+        ]
+      },
+      {
+        "name": "Solis",
+        "anchor": "solis",
+        "sheets": [
+          { "thumb": "/wp-content/uploads/2023/03/solid-hybrid-datasheet-1-217x300.png", "file": "/wp-content/uploads/2023/03/Solis-Hybrid-1-Phase.pdf" },
+          { "thumb": "/wp-content/uploads/2023/03/solid-hybrid-datasheet-2-222x300.png", "file": "/wp-content/uploads/2023/03/Solis-Hybrid-3-Phase.pdf" }
+        ]
+      }
+    ]
+  }
+}

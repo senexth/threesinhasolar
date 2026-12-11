@@ -1,0 +1,16 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import PostBody from "../../components/PostBody.astro";
+import { getPosts, type Post } from "../../lib/posts";
+
+export function getStaticPaths() {
+  return getPosts("events").map((post) => ({ params: { slug: post.slug }, props: { post } }));
+}
+
+const { post } = Astro.props as { post: Post };
+const firstText = post.content.find((b) => b.type === "p");
+---
+
+<Layout title={post.title} description={firstText && "text" in firstText ? firstText.text.slice(0, 155) : undefined} image={post.cover}>
+  <PostBody post={post} backHref="/events/" backLabel="All Events" />
+</Layout>

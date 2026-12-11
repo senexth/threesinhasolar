@@ -1,0 +1,16 @@
+---
+import Layout from "../layouts/Layout.astro";
+import PageHero from "../components/PageHero.astro";
+import OpexOffGridCalculator from "../components/OpexOffGridCalculator.astro";
+import opex from "../data/opex.json";
+---
+
+<Layout title="Opex Offgrid" description={opex.hero.body}>
+  <PageHero title="OPEX – Off Grid" body={opex.hero.body} variant="electric" />
+
+  <section id="opex-calculator" class="bg-soft py-20">
+    <div class="container-site">
+      <OpexOffGridCalculator />
+    </div>
+  </section>
+</Layout>

@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #ec1b22;
+  --color-brand-dark: #c4141a;
+  --color-ink: #222222;
+  --color-muted: #6b6b6b;
+  --color-soft: #f6f6f6;
+
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Fira Sans",
+    "Droid Sans", "Helvetica Neue", sans-serif;
+  --font-display: "Avenir Black", "Avenir", Helvetica, Arial, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-white font-sans text-ink antialiased;
+  }
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-display text-ink;
+  }
+  [id] {
+    scroll-margin-top: 6rem;
+  }
+}
+
+@layer components {
+  .container-site {
+    @apply mx-auto w-full max-w-[1140px] px-5;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center rounded-2xl border border-brand bg-brand px-8 pt-3.5 pb-2.5 text-sm font-bold text-white transition hover:bg-brand-dark hover:border-brand-dark;
+  }
+  .btn-outline {
+    @apply inline-flex items-center justify-center rounded-2xl border border-brand bg-white px-6 pt-2.5 pb-2 text-sm font-bold text-brand transition hover:bg-brand hover:text-white;
+  }
+  .section-title {
+    @apply text-center text-3xl md:text-4xl;
+  }
+  .prose-site p {
+    @apply mb-4 leading-relaxed text-muted;
+  }
+  .prose-site strong {
+    @apply text-ink;
+  }
+
+  /* Calculator widgets (ported from the old TWC calculator plugins) */
+  .calc {
+    @apply mx-auto w-full max-w-xl rounded-3xl border border-black/5 bg-white p-6 text-center shadow-xl md:p-10;
+  }
+  .calc h2 {
+    @apply mb-6 text-2xl md:text-3xl;
+  }
+  .calc h6 {
+    @apply mt-6 mb-1 text-xs font-bold tracking-wide text-muted uppercase;
+  }
+  .calc .field {
+    @apply flex flex-col-reverse gap-1 text-left;
+  }
+  .calc .field label {
+    @apply text-xs font-semibold text-muted;
+  }
+  .calc input,
+  .calc select {
+    @apply w-full rounded-xl border border-black/15 px-4 py-3 text-base outline-none focus:border-brand focus:ring-2 focus:ring-brand/20;
+  }
+  .calc .value {
+    @apply text-3xl font-bold;
+  }
+  .calc .value.red {
+    @apply text-brand;
+  }
+  .calc .tabs button {
+    @apply rounded-2xl border border-brand px-6 py-2 text-sm font-bold text-brand transition;
+  }
+  .calc .tabs button[aria-pressed="true"] {
+    @apply bg-brand text-white;
+  }
+}

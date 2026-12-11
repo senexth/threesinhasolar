@@ -1,0 +1,34 @@
+---
+import Layout from "../layouts/Layout.astro";
+import PageHero from "../components/PageHero.astro";
+import IconGrid from "../components/IconGrid.astro";
+import OpexOnGridCalculator from "../components/OpexOnGridCalculator.astro";
+import opex from "../data/opex.json";
+---
+
+<Layout title="Opex" description={opex.hero.body}>
+  <PageHero title={opex.hero.title} body={opex.hero.body} variant="electric">
+    <a href="#opex-calculator" class="btn mt-8">OPEX Calculator</a>
+  </PageHero>
+
+  <section class="container-site grid items-center gap-10 py-16 md:grid-cols-2">
+    <img src={opex.images[0]} alt="Solar panels on a roof" class="w-full rounded-3xl" loading="lazy" />
+    <div class="prose-site"><p set:html={opex.paragraphs[0]} /></div>
+  </section>
+
+  <section class="container-site grid items-center gap-10 pb-16 md:grid-cols-2">
+    <div class="prose-site order-2 md:order-1">
+      {opex.paragraphs.slice(1).map((p) => <p set:html={p} />)}
+    </div>
+    <img src={opex.images[1]} alt="Rooftop solar array" class="order-1 mx-auto max-h-[520px] w-auto rounded-3xl md:order-2" loading="lazy" />
+  </section>
+
+  <section id="opex-calculator" class="bg-soft py-20">
+    <div class="container-site">
+      <OpexOnGridCalculator />
+    </div>
+  </section>
+
+  <IconGrid title={opex.whyInvest.title} items={opex.whyInvest.items} />
+  <IconGrid title={opex.whyChoose.title} items={opex.whyChoose.items} />
+</Layout>

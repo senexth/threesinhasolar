@@ -1,0 +1,92 @@
+{
+  "hero": {
+    "title": "Sri Lanka's Best Most Affordable Solar Power Solutions",
+    "body": [
+      "Utilization of fuel, coal and nuclear heat to produce electricity destroys our natural environment and one day our children have to play inside an air conditioned room or in a green house.",
+      "Sustainability is no longer about doing less harm. Its about doing more good."
+    ],
+    "buttons": [
+      { "label": "Blogs", "href": "/blogs/" },
+      { "label": "Contact Us", "href": "/contact/" }
+    ]
+  },
+  "opex": {
+    "titleBefore": "Rent your roof and earn money with",
+    "highlight": "ZERO",
+    "titleAfter": "Investment",
+    "image": "/wp-content/uploads/2020/09/Screen-Shot-2020-09-22-at-4.57.40-PM.png",
+    "buttons": [
+      { "label": "OPEX Ongrid Calculator", "href": "/opex/#opex-calculator" },
+      { "label": "OPEX Offgrid Calculator", "href": "/opex-offgrid/#opex-calculator" }
+    ]
+  },
+  "gallery": [
+    "/wp-content/uploads/2021/06/solar-panel-5-1-300x300.jpg",
+    "/wp-content/uploads/2021/06/solar-panel-3-1-300x300.jpg",
+    "/wp-content/uploads/2021/06/solar-panel-4-1-300x300.jpg",
+    "/wp-content/uploads/2021/06/landing-1-300x300.jpg",
+    "/wp-content/uploads/2021/06/solar-panel-1-1-300x300.jpg",
+    "/wp-content/uploads/2021/06/DJI_0999-300x300.jpg",
+    "/wp-content/uploads/2021/06/DJI_0996-300x300.jpg",
+    "/wp-content/uploads/2021/06/DJI_0959-300x300.jpg",
+    "/wp-content/uploads/2021/06/DJI_0954-1-300x300.jpg",
+    "/wp-content/uploads/2021/06/DJI_0951-300x300.jpg",
+    "/wp-content/uploads/2021/06/DJI_0950-300x300.jpg",
+    "/wp-content/uploads/2021/06/DJI_0932-300x300.jpg",
+    "/wp-content/uploads/2021/06/DJI_0916-300x300.jpg",
+    "/wp-content/uploads/2021/06/DJI_0908-300x300.jpg",
+    "/wp-content/uploads/2021/06/DJI_0907-300x300.jpg",
+    "/wp-content/uploads/2021/06/DJI_0905-300x300.jpg",
+    "/wp-content/uploads/2021/06/DJI_0904-300x300.jpg",
+    "/wp-content/uploads/2021/06/DJI_0898-300x300.jpg",
+    "/wp-content/uploads/2021/06/DJI_0900-300x300.jpg",
+    "/wp-content/uploads/2021/06/DJI_0895-300x300.jpg",
+    "/wp-content/uploads/2021/06/DJI_0017-300x300.jpg",
+    "/wp-content/uploads/2021/06/DJI_0015-300x300.jpg",
+    "/wp-content/uploads/2021/06/DJI_0008-300x300.jpg",
+    "/wp-content/uploads/2021/06/04-300x300.jpg",
+    "/wp-content/uploads/2021/06/04-copy-300x300.jpg",
+    "/wp-content/uploads/2021/06/03-copy-300x300.jpg",
+    "/wp-content/uploads/2021/06/03-300x300.jpg",
+    "/wp-content/uploads/2021/06/02-273x300.jpg",
+    "/wp-content/uploads/2021/06/02-2-300x300.jpg",
+    "/wp-content/uploads/2021/06/01-copy-300x300.jpg",
+    "/wp-content/uploads/2021/06/01-300x300.jpg",
+    "/wp-content/uploads/2021/06/01-2-300x300.jpg",
+    "/wp-content/uploads/2021/06/MG_5253-copy-300x300.jpg",
+    "/wp-content/uploads/2021/06/MG_5236-300x300.jpg",
+    "/wp-content/uploads/2021/06/MG_5217-300x300.jpg",
+    "/wp-content/uploads/2021/06/MG_5213-copy-300x300.jpg",
+    "/wp-content/uploads/2023/04/WhatsApp-Image-2023-03-31-at-13.13.18-1-300x300.jpeg",
+    "/wp-content/uploads/2023/04/WhatsApp-Image-2023-03-31-at-13.13.18-300x300.jpeg",
+    "/wp-content/uploads/2023/04/WhatsApp-Image-2023-03-31-at-13.13.17-2-300x300.jpeg",
+    "/wp-content/uploads/2023/04/WhatsApp-Image-2023-03-31-at-13.13.17-1-300x300.jpeg",
+    "/wp-content/uploads/2023/04/WhatsApp-Image-2023-03-31-at-13.13.17-300x300.jpeg",
+    "/wp-content/uploads/2023/04/WhatsApp-Image-2023-03-31-at-13.13.16-300x300.jpeg"
+  ],
+  "groupImage": "/wp-content/uploads/2020/09/Screen-Shot-2020-09-22-at-5.09.25-PM.png",
+  "features": {
+    "images": [
+      "/wp-content/uploads/2021/06/solar-panel-3-1024x616.jpg",
+      "/wp-content/uploads/2021/06/solar-panel-1-1024x727.jpg"
+    ],
+    "items": [
+      {
+        "title": "Easy to maintain",
+        "body": "Solar energy systems generally don’t require a lot of maintenance. You only need to keep them relatively clean, so cleaning them a couple of times per year will do the job. Also, as there are no moving parts, there is no wear and tear. So, after covering the initial cost of the solar system, you can expect very little spending on maintenance and repair work."
+      },
+      {
+        "title": "Provides Clean, Renewable Energy",
+        "body": "Among all the benefits of solar panels, the most important thing is that solar energy is a truly renewable energy source. It can be harnessed in all areas of the world and is available every day. We cannot run out of solar energy, unlike some of the other sources of energy. Solar energy will be accessible as long as we have the sun, therefore sunlight will be available to us for at least 5 billion years when according to scientists the sun is going to die."
+      },
+      {
+        "title": "Reliable and Immune to Fails",
+        "body": "Solar power is reliable. Many homeowners favor solar energy because it is virtually immune to potential failings of utility companies, mainly in the form of political or economic turmoil, terrorism, natural disasters, or brownouts due to overuse. Rolling blackouts are a part of regular life in Sri Lanka and solar power could help you stay connected even when there is a power outage."
+      },
+      {
+        "title": "Economical",
+        "body": "In the long run, solar power is economical. Even though solar panels and installation involve some expenses, this cost is soon offset by savings on energy bills. Eventually, you will produce a profit on your use. The average solar unit in Sri Lanka is about 5–6 KWs. How much you will save depends on how big your array is, the capacity of your storage system, and the weather—and, of course, where you live and the sunlight available to you."
+      }
+    ]
+  }
+}

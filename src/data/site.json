@@ -1,0 +1,59 @@
+{
+  "name": "Three Sinha Solar",
+  "tagline": "Sri Lanka's Best Solar Power Solutions",
+  "logo": "/wp-content/uploads/2020/09/threesinhasolar_logo.png",
+  "footerLogo": "/wp-content/uploads/2020/09/Screen-Shot-2020-09-22-at-5.42.47-PM.png",
+  "headOffice": {
+    "label": "Head Office and Concept Center",
+    "address": "448, Nawala Road, Koswatta, Rajagiriya"
+  },
+  "hotlines": ["+94 (11) 7 656565", "+94 (77) 6 656565"],
+  "email": "sales@threesinhasolar.lk",
+  "social": {
+    "facebook": "https://www.facebook.com/solarsl",
+    "youtube": "https://www.youtube.com/channel/UClnUoWzFoRQ3t4IVioWD_OQ/"
+  },
+  "groupWebsite": "https://threesinha.lk/",
+  "credit": { "label": "TWC Innovations", "url": "https://twcinnovations.com" },
+  "nav": [
+    { "label": "Home", "href": "/" },
+    {
+      "label": "About",
+      "href": "/about/",
+      "children": [{ "label": "Events", "href": "/events/" }]
+    },
+    {
+      "label": "Our Companies",
+      "children": [
+        { "label": "ThreeSinha Industries", "href": "https://threesinha.lk/", "external": true },
+        { "label": "Iklo Industries", "href": "https://iklo.lk/", "external": true }
+      ]
+    },
+    {
+      "label": "Products",
+      "href": "/solar-systems/",
+      "children": [
+        { "label": "On Grid", "href": "/solar-systems/" },
+        { "label": "Off Grid", "href": "/off-grid/" },
+        { "label": "Hybrid", "href": "/hybrid/" }
+      ]
+    },
+    {
+      "label": "OPEX",
+      "children": [
+        { "label": "On Grid", "href": "/opex/" },
+        { "label": "Off Grid", "href": "/opex-offgrid/" },
+        { "label": "Hybrid", "href": "/opex-hybrid/" }
+      ]
+    }
+  ],
+  "footerNav": [
+    { "label": "Home", "href": "/" },
+    { "label": "About", "href": "/about/" },
+    { "label": "Events", "href": "/events/" },
+    { "label": "Blogs", "href": "/blogs/" },
+    { "label": "Products", "href": "/solar-systems/" },
+    { "label": "OPEX", "href": "/opex/" },
+    { "label": "Contact", "href": "/contact/" }
+  ]
+}

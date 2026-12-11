@@ -1,0 +1,145 @@
+---
+import site from "../data/site.json";
+
+type NavItem = {
+  label: string;
+  href?: string;
+  external?: boolean;
+  children?: NavItem[];
+};
+
+const nav = site.nav as NavItem[];
+const path = Astro.url.pathname.replace(/\/?$/, "/");
+const isActive = (item: NavItem): boolean =>
+  (!!item.href && !item.external && (item.href === "/" ? path === "/" : path.startsWith(item.href))) ||
+  (item.children ?? []).some(isActive);
+---
+
+<header class="sticky top-0 z-50 border-b border-black/5 bg-white/95 backdrop-blur">
+  <div class="container-site flex h-20 items-center justify-between gap-6">
+    <a href="/" class="shrink-0" aria-label={`${site.name} home`}>
+      <img src={site.logo} alt={site.name} width="160" height="44" class="h-11 w-auto" />
+    </a>
+
+    <!-- Desktop navigation -->
+    <nav class="hidden items-center gap-1 lg:flex" aria-label="Main">
+      {
+        nav.map((item) => (
+          <div class="group relative">
+            {item.href ? (
+              <a
+                href={item.href}
+                class:list={[
+                  "flex items-center gap-1 rounded-lg px-3 py-2 text-sm font-semibold transition hover:text-brand",
+                  isActive(item) ? "text-brand" : "text-ink",
+                ]}
+              >
+                {item.label}
+                {item.children && <span aria-hidden="true" class="text-[10px]">▾</span>}
+              </a>
+            ) : (
+              <button
+                type="button"
+                class:list={[
+                  "flex items-center gap-1 rounded-lg px-3 py-2 text-sm font-semibold transition hover:text-brand",
+                  isActive(item) ? "text-brand" : "text-ink",
+                ]}
+              >
+                {item.label}
+                <span aria-hidden="true" class="text-[10px]">▾</span>
+              </button>
+            )}
+            {item.children && (
+              <div class="invisible absolute top-full left-0 min-w-52 translate-y-1 rounded-xl border border-black/5 bg-white py-2 opacity-0 shadow-xl transition group-focus-within:visible group-focus-within:translate-y-0 group-focus-within:opacity-100 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100">
+                {item.children.map((child) => (
+                  <a
+                    href={child.href}
+                    {...(child.external ? { target: "_blank", rel: "noopener" } : {})}
+                    class:list={[
+                      "block px-4 py-2 text-sm transition hover:bg-soft hover:text-brand",
+                      isActive(child) ? "text-brand" : "text-ink",
+                    ]}
+                  >
+                    {child.label}
+                  </a>
+                ))}
+              </div>
+            )}
+          </div>
+        ))
+      }
+      <a href="/contact/" class="btn ml-3 px-6 pt-2.5 pb-2">Contact</a>
+    </nav>
+
+    <!-- Mobile toggle -->
+    <button
+      id="menu-toggle"
+      type="button"
+      class="rounded-lg p-2 text-brand lg:hidden"
+      aria-controls="mobile-menu"
+      aria-expanded="false"
+      aria-label="Open menu"
+    >
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+        <path d="M4 7h16M4 12h16M4 17h16"></path>
+      </svg>
+    </button>
+  </div>
+
+  <!-- Mobile navigation -->
+  <nav id="mobile-menu" class="hidden border-t border-black/5 bg-white lg:hidden" aria-label="Mobile">
+    <ul class="container-site py-3">
+      {
+        nav.map((item) => (
+          <li class="border-b border-black/5 last:border-0">
+            {item.children ? (
+              <details>
+                <summary class="flex cursor-pointer list-none items-center justify-between py-3 font-semibold">
+                  {item.label}
+                  <span aria-hidden="true">▾</span>
+                </summary>
+                <ul class="pb-2 pl-4">
+                  {item.href && (
+                    <li>
+                      <a href={item.href} class="block py-2 text-sm">
+                        {item.label}
+                      </a>
+                    </li>
+                  )}
+                  {item.children.map((child) => (
+                    <li>
+                      <a
+                        href={child.href}
+                        {...(child.external ? { target: "_blank", rel: "noopener" } : {})}
+                        class="block py-2 text-sm"
+                      >
+                        {child.label}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </details>
+            ) : (
+              <a href={item.href} class="block py-3 font-semibold">
+                {item.label}
+              </a>
+            )}
+          </li>
+        ))
+      }
+      <li class="pt-3">
+        <a href="/contact/" class="btn w-full">Contact</a>
+      </li>
+    </ul>
+  </nav>
+</header>
+
+<script>
+  const toggle = document.getElementById("menu-toggle");
+  const menu = document.getElementById("mobile-menu");
+  toggle?.addEventListener("click", () => {
+    const open = toggle.getAttribute("aria-expanded") === "true";
+    toggle.setAttribute("aria-expanded", String(!open));
+    menu?.classList.toggle("hidden", open);
+  });
+</script>

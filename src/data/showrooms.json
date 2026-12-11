@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Head Office and Concept Center",
+    "address": "448, Nawala Road, Koswatta, Rajagiriya",
+    "phone": "+94 11 7 65 65 65",
+    "email": "sales@threesinhasolar.lk",
+    "map": "https://maps.google.com/maps?q=448%2C%20Nawala%20Road%2C%20Koswatta%20%2C%20Rajagiriya%2C&t=m&z=10&output=embed&iwloc=near"
+  },
+  {
+    "name": "Three Sinha - Matara",
+    "address": "769, Galle Road, Madiha, Walgama, Matara",
+    "phone": "+94 81 7 65 65 65",
+    "email": "sales@threesinhasolar.lk",
+    "map": "https://maps.google.com/maps?q=769%2C%20Galle%20Road%2C%20Madiha%2C%20Walgama%2C%20Matara&t=m&z=10&output=embed&iwloc=near"
+  },
+  {
+    "name": "Three Sinha - Negombo",
+    "address": "504/1, Colombo Road Kurana, Katunayake",
+    "phone": "+94 31 7 65 65 65",
+    "email": "sales@threesinhasolar.lk",
+    "map": "https://maps.google.com/maps?q=504%2F1%2C%20Colombo%20Road%20Kurana%2C%20Katunayake&t=m&z=10&output=embed&iwloc=near"
+  },
+  {
+    "name": "Three Sinha - Kandy",
+    "address": "302, William Gopallawa Mawatha, Kandy.",
+    "phone": "+94 81 7 65 65 65",
+    "email": "sales@threesinhasolar.lk",
+    "map": "https://maps.google.com/maps?q=302%2C%20William%20Gopallawa%20Mawatha%2C%20Kandy.&t=m&z=10&output=embed&iwloc=near"
+  }
+]
