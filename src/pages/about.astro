@@ -65,11 +65,11 @@ import site from "../data/site.json";
   <!-- Affiliates -->
   <section class="container-site py-10">
     <h2 class="section-title mb-10">Our Technical Affiliates</h2>
-    <div class="grid grid-cols-2 items-center gap-8 sm:grid-cols-4 lg:grid-cols-7">
+    <div class="grid grid-cols-2 items-center gap-6 sm:grid-cols-4 lg:grid-cols-7">
       {
         about.technicalAffiliates.map((a) => (
           <a href={a.href} target="_blank" rel="noopener" title={a.name}>
-            <img src={a.image} alt={a.name} class="mx-auto max-h-16 w-auto grayscale transition hover:grayscale-0" loading="lazy" />
+            <img src={a.image} alt={a.name} class="mx-auto h-28 w-28 object-contain grayscale transition hover:grayscale-0" loading="lazy" />
           </a>
         ))
       }
@@ -80,7 +80,7 @@ import site from "../data/site.json";
       {
         about.serviceAffiliates.map((a) => (
           <a href={a.href} target="_blank" rel="noopener" title={a.name}>
-            <img src={a.image} alt={a.name} class="max-h-20 w-auto" loading="lazy" />
+            <img src={a.image} alt={a.name} class="h-28 w-28 object-contain" loading="lazy" />
           </a>
         ))
       }
